@@ -10,11 +10,15 @@ Express is a web application framework for Node that will be used in this projec
 
 **Frontend: Axios, React and Redux**
 
-Axios will be used to make frontend AJAX calls, this means that it will be possible to make XMLHttp Reqiests from the browser or HTTP requests from the Node environment.
+Axios will be used to make frontend AJAX calls, this means that it will be possible to make XMLHttp Requests from the browser or HTTP requests from the Node environment.
 
+React and Redux will be used to render each component of the website, at every request to filter the movies.
 
 
 **Technical Challenges**
 
 * Seeding our database with at least 100 movies, in which each one will have multiple information, such as director, producer, year, casting, amongst others, and that is the reason for using OMDb API for this project.
 * Finding the most practical way to display which streaming services to watch are available for each movie.
+* parsing through data form mongoDB
+* gathering data to display on webpage
+* figuring out a way to quickly search through database of movies
