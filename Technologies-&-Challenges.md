@@ -8,3 +8,5 @@ OMDb API is a RESTful web service to obtain movie information, which will be a g
 
 Express is a web application framework for Node that will be used in this project to write handlers to respond to different HTTP verb requests at different URL paths.
 
+**Frontend: React and Redux**
+
