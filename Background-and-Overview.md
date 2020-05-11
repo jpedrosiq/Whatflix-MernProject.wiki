@@ -1,1 +1,2 @@
-Welcome to the mern-project wiki!
+WhatFlix is a platform that helps the user to find a movie to watch, by filtering their options and narrowing down to the best option. 
+WhatFlix is primarily built with the MERN stack, a combination of following four technologies: MongoDB, Express, React, and Node.
